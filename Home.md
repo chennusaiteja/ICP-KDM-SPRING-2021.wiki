@@ -1,6 +1,12 @@
 ICP1
 
-Google Colab is a development tool to execute Python code. Execution of commands is easy and easily understandable and can be learn in a simple way.
+Google Colab is a development tool to execute Python code in the browser using Google Cloud. 
+
+1.Code ececution in Python
+2.Documentation of the code
+3.Import notebooks from GitHub
+4.Import notebooks from Google Drive
+5.Upload notebooks to GitHub or Google Drive
 
 Screenshot of the GitHub repository:
 https://user-images.githubusercontent.com/77810354/105726901-8a76dc80-5f50-11eb-9a3a-0a6b0b11c3c5.png
