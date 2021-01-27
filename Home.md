@@ -54,6 +54,6 @@ https://www.youtube.com/watch?v=paQ9BWvyPys
 
 GitHub Link:
 
-https://github.com/chennusaiteja/ICP-KDM-SPRING-2021/tree/main/ICP/SOURCE_CODE
+https://github.com/chennusaiteja/ICP-KDM-SPRING-2021
 
 
