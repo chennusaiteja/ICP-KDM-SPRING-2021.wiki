@@ -9,7 +9,8 @@ Google Colab is a development tool to execute Python code in the browser using G
 5.Upload notebooks to GitHub or Google Drive
 
 Screenshot of the GitHub repository:
-https://user-images.githubusercontent.com/77810354/105726901-8a76dc80-5f50-11eb-9a3a-0a6b0b11c3c5.png
+https://user-images.githubusercontent.com/77810354/106036743-b84c5480-60fb-11eb-82dd-5c7f3d01b213.PNG
+
 
 Screen shots of code and Data analysis tasks:
 https://user-images.githubusercontent.com/77810354/106036490-6a375100-60fb-11eb-8962-e3b9251236a5.PNG
