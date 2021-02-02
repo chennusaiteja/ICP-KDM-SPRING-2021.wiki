@@ -17,6 +17,13 @@ Parsing is technique how different words such as Subject, Verbs, Nouns, Noun Phr
 b.Screenshot of the GitHub repository:
 https://user-images.githubusercontent.com/77810354/106543454-c818ce00-652b-11eb-9ee0-110d0ce56ab9.PNG
 
+c.Screen shots of code and Data analysis tasks 
+https://user-images.githubusercontent.com/77810354/106550317-edf89f80-6538-11eb-8bef-8f812cd5cccd.PNG
+https://user-images.githubusercontent.com/77810354/106550320-ef29cc80-6538-11eb-9d17-f1127729823b.PNG
+https://user-images.githubusercontent.com/77810354/106550323-ef29cc80-6538-11eb-8f10-eca74530810d.PNG
+https://user-images.githubusercontent.com/77810354/106550325-efc26300-6538-11eb-8872-10b40ae992e7.PNG
+https://user-images.githubusercontent.com/77810354/106550330-f0f39000-6538-11eb-84a6-ac256d1afdda.PNG
+
 
 
 
