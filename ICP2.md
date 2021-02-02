@@ -14,5 +14,11 @@ Parsing:
 Parsing is technique how different words such as Subject, Verbs, Nouns, Noun Phrases, etc. are sequenced in a sentence.
 
 
+b.Screenshot of the GitHub repository:
+https://user-images.githubusercontent.com/77810354/106543454-c818ce00-652b-11eb-9ee0-110d0ce56ab9.PNG
+
+
+
+
 
 
