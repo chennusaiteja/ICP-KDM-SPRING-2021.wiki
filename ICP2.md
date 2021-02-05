@@ -22,7 +22,6 @@ https://user-images.githubusercontent.com/77810354/106550317-edf89f80-6538-11eb-
 https://user-images.githubusercontent.com/77810354/106550320-ef29cc80-6538-11eb-9d17-f1127729823b.PNG
 https://user-images.githubusercontent.com/77810354/106550323-ef29cc80-6538-11eb-8f10-eca74530810d.PNG
 https://user-images.githubusercontent.com/77810354/106550325-efc26300-6538-11eb-8872-10b40ae992e7.PNG
-https://user-images.githubusercontent.com/77810354/106550330-f0f39000-6538-11eb-84a6-ac256d1afdda.PNG
 
 d.ICP description what was the task you were performing
 I have performed NLP tasks
@@ -42,7 +41,6 @@ https://user-images.githubusercontent.com/77810354/106550312-ec2edc00-6538-11eb-
 https://user-images.githubusercontent.com/77810354/106550319-ee913600-6538-11eb-9b21-b77aafb80677.PNG
 https://user-images.githubusercontent.com/77810354/106550320-ef29cc80-6538-11eb-9d17-f1127729823b.PNG
 https://user-images.githubusercontent.com/77810354/106550327-f05af980-6538-11eb-9b5e-5b801e0be412.PNG
-https://user-images.githubusercontent.com/77810354/106550329-f0f39000-6538-11eb-89a3-ebc4e2fd0f7e.PNG
 https://user-images.githubusercontent.com/77810354/106550331-f18c2680-6538-11eb-99ae-0b5ffcc1bd2e.PNG
 
 h.Video link
