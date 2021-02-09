@@ -23,6 +23,10 @@ https://user-images.githubusercontent.com/77810354/107311165-d4fd6a80-6ab3-11eb-
 https://user-images.githubusercontent.com/77810354/107311167-d6c72e00-6ab3-11eb-8772-e783cd8c98b7.PNG
 https://user-images.githubusercontent.com/77810354/107311168-d6c72e00-6ab3-11eb-84f1-92563e69a55e.PNG
 https://user-images.githubusercontent.com/77810354/107311170-d7f85b00-6ab3-11eb-8efa-334c8060608e.PNG
+https://user-images.githubusercontent.com/77810354/107314222-2d376b00-6aba-11eb-9b61-a3e5f9275e59.PNG
+https://user-images.githubusercontent.com/77810354/107314228-31fc1f00-6aba-11eb-98dc-ce559e068614.PNG
+https://user-images.githubusercontent.com/77810354/107314240-39232d00-6aba-11eb-9030-63f9e352e158.PNG
+https://user-images.githubusercontent.com/77810354/107314243-3a545a00-6aba-11eb-8f51-8abfbaf9da14.PNG
 
 I have performed NLP tasks 
 Triplet Extraction
@@ -44,5 +48,8 @@ https://user-images.githubusercontent.com/77810354/107311165-d4fd6a80-6ab3-11eb-
 https://user-images.githubusercontent.com/77810354/107311167-d6c72e00-6ab3-11eb-8772-e783cd8c98b7.PNG
 https://user-images.githubusercontent.com/77810354/107311168-d6c72e00-6ab3-11eb-84f1-92563e69a55e.PNG
 https://user-images.githubusercontent.com/77810354/107311170-d7f85b00-6ab3-11eb-8efa-334c8060608e.PNG
-
+https://user-images.githubusercontent.com/77810354/107314222-2d376b00-6aba-11eb-9b61-a3e5f9275e59.PNG
+https://user-images.githubusercontent.com/77810354/107314228-31fc1f00-6aba-11eb-98dc-ce559e068614.PNG
+https://user-images.githubusercontent.com/77810354/107314240-39232d00-6aba-11eb-9030-63f9e352e158.PNG
+https://user-images.githubusercontent.com/77810354/107314243-3a545a00-6aba-11eb-8f51-8abfbaf9da14.PNG
 
