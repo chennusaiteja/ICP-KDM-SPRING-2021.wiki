@@ -10,8 +10,7 @@ Meronym is a word that denotes a constituent part or a member of something.
 A word that names the whole of which a given word is a part.
 
 b.Screenshot of the GitHub repository: 
-https://github.com/chennusaiteja/ICP-KDM-SPRING-2021/tree/main/ICP3/SOURCE%20CODE
-
+https://user-images.githubusercontent.com/77810354/107314556-dd0cd880-6aba-11eb-88a4-358922c233a0.PNG
 c.Screen shots of code and Data analysis tasks
 
 https://user-images.githubusercontent.com/77810354/107304292-cceafe00-6aa6-11eb-9ff7-73907d208948.PNG
@@ -53,3 +52,5 @@ https://user-images.githubusercontent.com/77810354/107314228-31fc1f00-6aba-11eb-
 https://user-images.githubusercontent.com/77810354/107314240-39232d00-6aba-11eb-9030-63f9e352e158.PNG
 https://user-images.githubusercontent.com/77810354/107314243-3a545a00-6aba-11eb-8f51-8abfbaf9da14.PNG
 
+Video link:
+https://www.youtube.com/watch?v=dF-ThS5ycXc&feature=youtu.be
