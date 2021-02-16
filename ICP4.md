@@ -25,3 +25,17 @@ The truncate() method resizes the file to the given number of bytes.
 <img src="https://user-images.githubusercontent.com/77810354/108012041-64fc6080-702e-11eb-8e5b-d64229f03925.PNG" alt="alt text" width="700" height="350">
 
 
+**Transformation2**
+
+
+A groupby operation involves some combination of splitting the object, applying a function, and combining the results. This can be used to group large amounts of data and compute operations on these groups.
+<img src="https://user-images.githubusercontent.com/77810354/108012043-662d8d80-702e-11eb-94fd-edb238fce8d7.PNG" alt="alt text" width="700" height="350">
+
+**Transformation3**
+
+
+Filtering data for monthlyCharges which are less than 50 USD
+<img src="https://user-images.githubusercontent.com/77810354/108012297-07b4df00-702f-11eb-9f14-fbbfac4944d0.PNG" alt="alt text" width="700" height="350">
+
+
+
