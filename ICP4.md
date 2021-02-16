@@ -9,3 +9,6 @@ After the transformation, the resultant RDD is always different from its parent 
 
 **RDD actions** are operations that return the raw values, In other words, any RDD function that returns other than RDD[T] is considered as an action in spark programming. In this tutorial, we will learn RDD actions with Scala examples.
 
+Screenshot of the GitHub repository 
+
+<img src="(https://user-images.githubusercontent.com/77810354/108011272-bd326300-702c-11eb-9ddd-f93fa20d1200.PNG" width="800" height="400">
