@@ -11,4 +11,4 @@ After the transformation, the resultant RDD is always different from its parent 
 
 Screenshot of the GitHub repository 
 
-<img src="https://user-images.githubusercontent.com/77810354/108011272-bd326300-702c-11eb-9ddd-f93fa20d1200.PNG" alt="alt text" width="800" height="400">
+<img src="https://user-images.githubusercontent.com/77810354/108011272-bd326300-702c-11eb-9ddd-f93fa20d1200.PNG" alt="alt text" width="700" height="350">
