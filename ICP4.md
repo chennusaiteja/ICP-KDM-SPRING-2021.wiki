@@ -9,7 +9,7 @@ After the transformation, the resultant RDD is always different from its parent 
 
 **RDD actions** are operations that return the raw values, In other words, any RDD function that returns other than RDD[T] is considered as an action in spark programming. In this tutorial, we will learn RDD actions with Scala examples.
 
-**Screenshot of the GitHub repository **
+**Screenshot of the GitHub repository**
 
 <img src="https://user-images.githubusercontent.com/77810354/108011272-bd326300-702c-11eb-9ddd-f93fa20d1200.PNG" alt="alt text" width="700" height="350">
 
@@ -66,8 +66,13 @@ get last 3 element using tail function
 **ACTION 4**
 
 Printing summary
+
 <img src="https://user-images.githubusercontent.com/77810354/108012549-b0fbd500-702f-11eb-85c0-7efdbaa8114d.PNG" alt="alt text" width="700" height="350">
 
 **Challenges that you faced**
 
 I faced some issues while performing transformation using lamda
+
+**Video link**
+
+https://youtu.be/WrC2ehBsHR8
