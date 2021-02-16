@@ -13,8 +13,15 @@ Screenshot of the GitHub repository
 
 <img src="https://user-images.githubusercontent.com/77810354/108011272-bd326300-702c-11eb-9ddd-f93fa20d1200.PNG" alt="alt text" width="700" height="350">
 
-Screen shots of code and Data analysis tasks
+Screen shots of code and Data analysis tasks with output
+
+**Transformation1**
 
 
+A lambda function is a small anonymous function.A lambda function can take any number of arguments, but can only have one expression.The power of lambda is better shown when you use them as an anonymous function inside another function.
+
+The truncate() method resizes the file to the given number of bytes.
+
+<img src="https://user-images.githubusercontent.com/77810354/108012041-64fc6080-702e-11eb-8e5b-d64229f03925.PNG" alt="alt text" width="700" height="350">
 
 
