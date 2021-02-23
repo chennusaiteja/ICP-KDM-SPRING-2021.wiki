@@ -26,7 +26,7 @@ Reading the text files from the path /content/news/t1.txt
 
 **a.Find out the top10 TF-IDF words for the above input.**
 
-**FInding the top 10 TF- IDF words from the above 5 text files(t1.txt, t2.txt,t3.txt, t4.txt, t5.txt)**
+**Finding the top 10 TF- IDF words from the above 5 text files(t1.txt, t2.txt,t3.txt, t4.txt, t5.txt)**
 
 using sklearn library which has inbuilt Tfidf vectorizer class which can generate tfidf for given corpus
 
@@ -34,7 +34,7 @@ using sklearn library which has inbuilt Tfidf vectorizer class which can generat
 
 **b.Find out the top10 TF-IDF words for the lemmatized input**
 
-FInding the top 10 TF- IDF words from the above 5 text files(t1.txt, t2.txt,t3.txt, t4.txt, t5.txt)for lemmatized input
+Finding the top 10 TF- IDF words from the above 5 text files(t1.txt, t2.txt,t3.txt, t4.txt, t5.txt)for lemmatized input
 Using nltk library for tokenization 
 nltk.word_tokenize method used to tokenize the words.
 
