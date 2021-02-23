@@ -6,13 +6,20 @@ TF (Term Frequency) – In the context of term and document, TF is defined as th
 
 DF (Document Frequency) – In the context of term and all the documents in corpus, DF is defined as the number of documents that contain the term. Term and Document Corpus are independent variables and DF is dependent on these. Let us denote DF as a function of term (t) and document corpus (D) : DF(t,D).
 
-Screenshot of the GitHub repository 
+**Screenshot of the GitHub repository **
 <img src="https://user-images.githubusercontent.com/77810354/108794511-d3e83500-75ab-11eb-8b25-f509c56ed525.PNG" alt="alt text" width="700" height="350">
 
-Screen shots of code and Data analysis tasks
+**Screen shots of code and Data analysis tasks**
 Creating 5 separate text files containing text data (blogs,news articles etc)and perform the following Tasks:
+<img src="https://user-images.githubusercontent.com/77810354/108794515-d480cb80-75ab-11eb-91a8-65a433565ea4.PNG" alt="alt text" width="700" height="350">
 
 a.Find out the top10 TF-IDF words for the above input.
 FInding the top 10 TF- IDF words from the above 5 text files(t1.txt, t2.txt,t3.txt, t4.txt, t5.txt)
 
-<img src="https://user-images.githubusercontent.com/77810354/108794515-d480cb80-75ab-11eb-91a8-65a433565ea4.PNG" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/77810354/108794518-d5196200-75ab-11eb-819e-803f4ca851a4.PNG" alt="alt text" width="700" height="350">
+
+b.Find out the top10 TF-IDF words for the lemmatized input
+FInding the top 10 TF- IDF words from the above 5 text files(t1.txt, t2.txt,t3.txt, t4.txt, t5.txt)for lemmatized input
+
+<img src="https://user-images.githubusercontent.com/77810354/108794523-d64a8f00-75ab-11eb-91a2-8639339ba3fc.PNG" alt="alt text" width="700" height="350">
+
