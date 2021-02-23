@@ -13,12 +13,12 @@ DF (Document Frequency) – In the context of term and all the documents in corp
 Creating 5 separate text files containing text data (blogs,news articles etc)and perform the following Tasks:
 <img src="https://user-images.githubusercontent.com/77810354/108794515-d480cb80-75ab-11eb-91a8-65a433565ea4.PNG" alt="alt text" width="700" height="350">
 
-a.Find out the top10 TF-IDF words for the above input.
+**a.Find out the top10 TF-IDF words for the above input.**
 FInding the top 10 TF- IDF words from the above 5 text files(t1.txt, t2.txt,t3.txt, t4.txt, t5.txt)
 
 <img src="https://user-images.githubusercontent.com/77810354/108794518-d5196200-75ab-11eb-819e-803f4ca851a4.PNG" alt="alt text" width="700" height="350">
 
-b.Find out the top10 TF-IDF words for the lemmatized input
+**b.Find out the top10 TF-IDF words for the lemmatized input**
 FInding the top 10 TF- IDF words from the above 5 text files(t1.txt, t2.txt,t3.txt, t4.txt, t5.txt)for lemmatized input
 
 <img src="https://user-images.githubusercontent.com/77810354/108794523-d64a8f00-75ab-11eb-91a2-8639339ba3fc.PNG" alt="alt text" width="700" height="350">
