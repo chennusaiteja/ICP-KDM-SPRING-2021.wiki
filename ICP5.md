@@ -35,6 +35,8 @@ using sklearn library which has inbuilt Tfidf vectorizer class which can generat
 **b.Find out the top10 TF-IDF words for the lemmatized input**
 
 FInding the top 10 TF- IDF words from the above 5 text files(t1.txt, t2.txt,t3.txt, t4.txt, t5.txt)for lemmatized input
+Using nltk library for tokenization 
+nltk.word_tokenize method used to tokenize the words.
 
 <img src="https://user-images.githubusercontent.com/77810354/108794523-d64a8f00-75ab-11eb-91a2-8639339ba3fc.PNG" alt="alt text" width="700" height="350">
 
