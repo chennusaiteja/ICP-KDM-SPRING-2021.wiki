@@ -1,3 +1,11 @@
+# TF-IDF = Term Frequency (TF) * Inverse Document Frequency (IDF)
+
+Terminology
+t — term (word)
+d — document (set of words)
+N — count of corpus
+corpus — the total document set
+
 TF-IDF is a statistical measure that evaluates how relevant a word is to a document in a collection of documents. This is done by multiplying two metrics: how many times a word appears in a document, and the inverse document frequency of the word across a set of documents.
 
 The term frequency of a word in a document. There are several ways of calculating this frequency, with the simplest being a raw count of instances a word appears in a document. Then, there are ways to adjust the frequency, by length of a document, or by the raw frequency of the most frequent word in a document.The inverse document frequency of the word across a set of documents. This means, how common or rare a word is in the entire document set. The closer it is to 0, the more common a word is. This metric can be calculated by taking the total number of documents, dividing it by the number of documents that contain a word, and calculating the logarithm.
@@ -54,6 +62,8 @@ Word2Vec consists of models for generating word embedding. These models are shal
 
 <img src="https://user-images.githubusercontent.com/77810354/108794538-da76ac80-75ab-11eb-90b0-eee7617658f8.PNG" alt="alt text" width="700" height="350">
 
+b.Try with Lemmatization
 
 
+finding  the W2V similar words (words with higher cosine similarity) for the Top10 TF-IDF Words with Lemmatization 
 
