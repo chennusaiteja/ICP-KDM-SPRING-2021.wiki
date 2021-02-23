@@ -19,6 +19,9 @@ DF (Document Frequency) – In the context of term and all the documents in corp
 
 **Screen shots of code and Data analysis tasks**
 Creating 5 separate text files containing text data (blogs,news articles etc)and perform the following Tasks:
+
+Reading the text files from the path /content/news/t1.txt
+
 <img src="https://user-images.githubusercontent.com/77810354/108794515-d480cb80-75ab-11eb-91a8-65a433565ea4.PNG" alt="alt text" width="700" height="350">
 
 **a.Find out the top10 TF-IDF words for the above input.**
