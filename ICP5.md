@@ -15,7 +15,7 @@ Creating 5 separate text files containing text data (blogs,news articles etc)and
 
 **a.Find out the top10 TF-IDF words for the above input.**
 
-FInding the top 10 TF- IDF words from the above 5 text files(t1.txt, t2.txt,t3.txt, t4.txt, t5.txt)
+**FInding the top 10 TF- IDF words from the above 5 text files(t1.txt, t2.txt,t3.txt, t4.txt, t5.txt)**
 
 <img src="https://user-images.githubusercontent.com/77810354/108794518-d5196200-75ab-11eb-819e-803f4ca851a4.PNG" alt="alt text" width="700" height="350">
 
@@ -26,6 +26,7 @@ FInding the top 10 TF- IDF words from the above 5 text files(t1.txt, t2.txt,t3.t
 <img src="https://user-images.githubusercontent.com/77810354/108794523-d64a8f00-75ab-11eb-91a2-8639339ba3fc.PNG" alt="alt text" width="700" height="350">
 
 **output**
+
 <img src="https://user-images.githubusercontent.com/77810354/108794526-d6e32580-75ab-11eb-9f8d-56a4d12aeaf8.PNG" alt="alt text" width="700" height="350">
 
 c.Find out the top10 TF-IDF words for the n-gram based input.
