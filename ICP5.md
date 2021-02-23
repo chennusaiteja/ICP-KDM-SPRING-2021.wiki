@@ -7,6 +7,6 @@ TF (Term Frequency) – In the context of term and document, TF is defined as th
 DF (Document Frequency) – In the context of term and all the documents in corpus, DF is defined as the number of documents that contain the term. Term and Document Corpus are independent variables and DF is dependent on these. Let us denote DF as a function of term (t) and document corpus (D) : DF(t,D).
 
 Screenshot of the GitHub repository 
-
+<img src="https://user-images.githubusercontent.com/77810354/108794511-d3e83500-75ab-11eb-8b25-f509c56ed525.PNG" alt="alt text" width="700" height="350">
 
 
