@@ -9,4 +9,7 @@ DF (Document Frequency) – In the context of term and all the documents in corp
 Screenshot of the GitHub repository 
 <img src="https://user-images.githubusercontent.com/77810354/108794511-d3e83500-75ab-11eb-8b25-f509c56ed525.PNG" alt="alt text" width="700" height="350">
 
+Screen shots of code and Data analysis tasks
+
+<img src="https://user-images.githubusercontent.com/77810354/108794511-d3e83500-75ab-11eb-8b25-f509c56ed525.PNG" alt="alt text" width="700" height="350" colour="black">
 
