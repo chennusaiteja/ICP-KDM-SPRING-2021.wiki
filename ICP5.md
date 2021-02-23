@@ -39,3 +39,21 @@ Here we are converting data in to N- gram and passing it as input to find the to
 
 <img src="https://user-images.githubusercontent.com/77810354/108794533-d8ace900-75ab-11eb-87a1-64a5ec831592.PNG" alt="alt text" width="700" height="350">
 
+
+**Simple spark program to read a dataset and find the W2V similar words (words with higher cosine similarity) for the Top10 TF-IDF Words**
+
+
+<img src="https://user-images.githubusercontent.com/77810354/108794536-d9457f80-75ab-11eb-921b-593d400930ae.PNG" alt="alt text" width="700" height="350">
+
+Word Embedding is a language modeling technique used for mapping words to vectors of real numbers. It represents words or phrases in vector space with several dimensions. Word embeddings can be generated using various methods like neural networks, co-occurrence matrix, probabilistic models, etc.
+
+Word2Vec consists of models for generating word embedding. These models are shallow two layer neural networks having one input layer, one hidden layer and one output layer.
+
+**a.Try without NLP**
+
+
+<img src="https://user-images.githubusercontent.com/77810354/108794538-da76ac80-75ab-11eb-90b0-eee7617658f8.PNG" alt="alt text" width="700" height="350">
+
+
+
+
