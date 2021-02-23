@@ -62,8 +62,50 @@ Word2Vec consists of models for generating word embedding. These models are shal
 
 <img src="https://user-images.githubusercontent.com/77810354/108794538-da76ac80-75ab-11eb-90b0-eee7617658f8.PNG" alt="alt text" width="700" height="350">
 
-b.Try with Lemmatization
+**b.Try with Lemmatization**
 
 
-finding  the W2V similar words (words with higher cosine similarity) for the Top10 TF-IDF Words with Lemmatization 
+**finding  the W2V similar words (words with higher cosine similarity) for the Top10 TF-IDF Words with Lemmatization **
+
+Lemmatization is a process of removing inflectional endings only and to return the base or dictionary form of a word, which is known as the lemma.
+
+<img src="https://user-images.githubusercontent.com/77810354/108794542-dba7d980-75ab-11eb-8150-45c9de9b3483.PNG" alt="alt text" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/77810354/108794500-d0ed4480-75ab-11eb-8288-8fff7ffd53d4.PNG" alt="alt text" width="700" height="350">
+
+**output:**
+
+<img src="https://user-images.githubusercontent.com/77810354/108794486-ce8aea80-75ab-11eb-9c5e-f9eb1837fbb7.PNG" alt="alt text" width="700" height="350">
+
+**c.Try with NGrams**
+
+**Bigrams: Bigram is 2 consecutive words in a sentence. E.g. “The boy is playing football”. The bigrams here are:**
+
+Example:
+
+The boy
+Boy is
+Is playing
+Playing football
+
+**Trigrams: Trigram is 3 consecutive words in a sentence. For the above example trigrams will be:**
+
+Example:
+
+The boy is
+Boy is playing
+Is playing football
+
+<img src="https://user-images.githubusercontent.com/77810354/108794506-d21e7180-75ab-11eb-9c62-aecc99f7fa44.PNG" alt="alt text" width="700" height="350">
+
+**output:**
+
+<img src="https://user-images.githubusercontent.com/77810354/108794509-d2b70800-75ab-11eb-8cb8-62c892691f8e.PNG" alt="alt text" width="700" height="350">
+
+
+**Video link:**
+
+https://youtu.be/4e7OV6euXhY
+
+Challenging task is to pass different kinds of input data like N-gram, Lemmatization and etc...
 
