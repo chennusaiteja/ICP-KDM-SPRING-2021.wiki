@@ -28,6 +28,8 @@ Reading the text files from the path /content/news/t1.txt
 
 **FInding the top 10 TF- IDF words from the above 5 text files(t1.txt, t2.txt,t3.txt, t4.txt, t5.txt)**
 
+using sklearn library which has inbuilt Tfidf vectorizer class which can generate tfidf for given corpus
+
 <img src="https://user-images.githubusercontent.com/77810354/108794518-d5196200-75ab-11eb-819e-803f4ca851a4.PNG" alt="alt text" width="700" height="350">
 
 **b.Find out the top10 TF-IDF words for the lemmatized input**
