@@ -10,6 +10,9 @@ Screenshot of the GitHub repository
 <img src="https://user-images.githubusercontent.com/77810354/108794511-d3e83500-75ab-11eb-8b25-f509c56ed525.PNG" alt="alt text" width="700" height="350">
 
 Screen shots of code and Data analysis tasks
+Creating 5 separate text files containing text data (blogs,news articles etc)and perform the following Tasks:
 
-<img src="https://user-images.githubusercontent.com/77810354/108794511-d3e83500-75ab-11eb-8b25-f509c56ed525.PNG" alt="alt text" width="700" height="350" colour="black">
+a.Find out the top10 TF-IDF words for the above input.
+FInding the top 10 TF- IDF words from the above 5 text files(t1.txt, t2.txt,t3.txt, t4.txt, t5.txt)
 
+<img src="https://user-images.githubusercontent.com/77810354/108794515-d480cb80-75ab-11eb-91a8-65a433565ea4.PNG" alt="alt text" width="700" height="350">
