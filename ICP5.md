@@ -23,3 +23,4 @@ FInding the top 10 TF- IDF words from the above 5 text files(t1.txt, t2.txt,t3.t
 
 <img src="https://user-images.githubusercontent.com/77810354/108794523-d64a8f00-75ab-11eb-91a2-8639339ba3fc.PNG" alt="alt text" width="700" height="350">
 
+<img src="https://user-images.githubusercontent.com/77810354/108794526-d6e32580-75ab-11eb-9f8d-56a4d12aeaf8.PNG" alt="alt text" width="700" height="350">
