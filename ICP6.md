@@ -15,7 +15,14 @@ These are adjustable parameters that must be tuned in order to obtain a model wi
 Coherence measures the relative distance between words within a topic. There are two major types C_V typically 0 < x < 1 and uMass -14 < x < 14. It's rare to see a coherence of 1 or +.9 unless the words being measured are either identical words or bigrams. Like United and States would likely return a coherence score of ~.94 or hero and hero would return a coherence of 1. The overall coherence score of a topic is the average of the distances between words. I try and attain a .7 in my LDAs if I'm using c_v I think that is a strong topic correlation.
 
 
-# Screenshot of the GitHub repository
+### # Screenshot of the GitHub repository
 
 ![](https://user-images.githubusercontent.com/77810354/109590409-f0e3b180-7b31-11eb-921c-19c1b387444a.PNG)
+
+## Description:
+
+pyLDAvis is a interactive LDA visualization python package. What my results look like? I took one screenshot of pyLDAvis result as shown in the below figure. The area of circle represents the importance of each topic over the entire corpus, the distance between the center of circles indicate the similarity between topics. For each topic, the histogram on the right side listed the top 30 most relevant terms. LDA helped me extracted 10 main topics . Take the topic one for example, the most relevant terms I saw are love, bought, one, etc.
+![](https://user-images.githubusercontent.com/77810354/109591507-a7946180-7b33-11eb-8eb9-1bb5054a6242.PNG)
+
+
 
