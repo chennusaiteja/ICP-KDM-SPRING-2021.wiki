@@ -27,7 +27,7 @@ pyLDAvis is a interactive LDA visualization python package. What my results look
 
 ### Observation:
 
-Increasing the number of topics and words resulted in closely topic bubbles. Here my parameters were num_topics = 10, passes = 15 and num_words = 5.
+Increasing the number of topics and words resulted in overlap topic bubbles. Here my parameters were num_topics = 10, passes = 15 and num_words = 5.
 
 Out put for the below input parameters
 
