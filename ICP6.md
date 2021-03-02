@@ -76,3 +76,14 @@ num_topics = 15, passes=10, num_words=4
 ### Cohererenc score for the above input hyperparameters
 
 ![](https://user-images.githubusercontent.com/77810354/109599241-df55d600-7b40-11eb-80d4-2f258ea9c4f7.PNG)
+
+### Analysis:
+
+The pyLDAvis library is incredibly effective at conveying the trends between words and the topic distribution among documents in the corpus. I'd like to further adjust the parameters for this code and see what other topics we can generate. Since we was pleased with the results after lowering no_above, we might try increasing the number of topics. The hyperparameters I have used have value of num_topics = 4, passes=10, num_words=3 is found best of all.
+
+
+### Video link
+
+https://www.youtube.com/watch?v=Ujp7v11ogQU
+
+Challenging task to find the best model with more number of topics with out any overlap.
