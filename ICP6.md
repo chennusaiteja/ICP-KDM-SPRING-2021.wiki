@@ -86,4 +86,4 @@ The pyLDAvis library is incredibly effective at conveying the trends between wor
 
 https://www.youtube.com/watch?v=Ujp7v11ogQU
 
-Challenging task to find the best model with more number of topics with out any overlap.
+Challenging task is to find the best model with more number of topics with out any overlap.
