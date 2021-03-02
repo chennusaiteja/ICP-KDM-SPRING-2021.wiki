@@ -51,4 +51,11 @@ Cohererenc score for the above imput parameters
 
 ![](https://user-images.githubusercontent.com/77810354/109593781-a06f5280-7b37-11eb-9d8c-b0ff452f2501.PNG)
 
+Out put for the below input parameters
+
+num_topics = 4, passes=10, num_words=3
+
+![](https://user-images.githubusercontent.com/77810354/109596024-70c24980-7b3b-11eb-9df8-0b88472ab525.PNG)
+
+
 
