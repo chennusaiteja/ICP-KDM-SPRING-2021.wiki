@@ -35,8 +35,20 @@ num_topics = 10, id2word=dictionary, passes=15, alpha='auto', eta=0.01, no_below
 
 ![](https://user-images.githubusercontent.com/77810354/109593107-62bdfa00-7b36-11eb-8e88-ed78dcd21280.PNG)
 
+![](https://user-images.githubusercontent.com/77810354/109594171-59359180-7b38-11eb-8122-afa630944b84.PNG)
+
 coherence score deceresed with the above parameters
 
 ![](https://user-images.githubusercontent.com/77810354/109593191-87b26d00-7b36-11eb-9ee0-37bc15bdfc24.PNG)
+
+Out put for the below input parameters
+
+num_topics = 5, id2word=dictionary, passes=15, alpha='auto', eta=0.1, no_below=3, no_above=0.8, num_words=10
+
+![](https://user-images.githubusercontent.com/77810354/109593777-9ea58f00-7b37-11eb-856b-cf41b46e63ee.PNG)
+
+Cohererenc score for the above imput parameters
+
+![](https://user-images.githubusercontent.com/77810354/109593781-a06f5280-7b37-11eb-9d8c-b0ff452f2501.PNG)
 
 
