@@ -25,4 +25,18 @@ pyLDAvis is a interactive LDA visualization python package. What my results look
 ![](https://user-images.githubusercontent.com/77810354/109591507-a7946180-7b33-11eb-8eb9-1bb5054a6242.PNG)
 
 
+### Observation:
+
+Increasing the number of topics and words resulted in closely topic bubbles. Here my parameters were num_topics = 10, passes = 15 and num_words = 5.
+
+Out put for the below input parameters
+
+num_topics = 10, id2word=dictionary, passes=15, alpha='auto', eta=0.01, no_below=3, no_above=0.8, num_words=5
+
+![](https://user-images.githubusercontent.com/77810354/109593107-62bdfa00-7b36-11eb-8e88-ed78dcd21280.PNG)
+
+coherence score deceresed with the above parameters
+
+![](https://user-images.githubusercontent.com/77810354/109593191-87b26d00-7b36-11eb-9ee0-37bc15bdfc24.PNG)
+
 
