@@ -36,6 +36,9 @@ The W3C Web Ontology Language (OWL) is a Semantic Web language designed to repre
 
 ![](https://user-images.githubusercontent.com/77810354/110419233-887b5f80-805e-11eb-9530-a0d173ba3b8e.PNG)
 
+### Giving Object property hierarchy:
+
+![](https://user-images.githubusercontent.com/77810354/110515855-7802cd80-80ce-11eb-84fa-444c1a2e9e84.PNG)
 
 ### Visualization of Ontology in WebVOWL.
 
@@ -44,5 +47,12 @@ And having property of Gender.
 ![](https://user-images.githubusercontent.com/77810354/110419231-887b5f80-805e-11eb-8ae0-125a45fdaf1a.PNG)
 
 
+### Video Link:
 
+https://www.youtube.com/watch?v=xxrNo3nCoqw&t=1s
+
+
+### Challanges faced:
+
+Undertanding the whole Protege tool is bit difficult.
 
