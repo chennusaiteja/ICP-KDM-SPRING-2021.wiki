@@ -22,6 +22,16 @@ The W3C Web Ontology Language (OWL) is a Semantic Web language designed to repre
 
 ![](https://user-images.githubusercontent.com/77810354/110419232-887b5f80-805e-11eb-9728-cf3a9e0a17ba.PNG)
 
+### Adding sub-classes and instances by right click on parent class
+
+![](https://user-images.githubusercontent.com/77810354/110419234-8913f600-805e-11eb-8892-1d16f302b6e5.PNG)
+
+### Creating individuals by giving object property assertion as male and Data property assertion full name as sai teja 
+
+![](https://user-images.githubusercontent.com/77810354/110419233-887b5f80-805e-11eb-9530-a0d173ba3b8e.PNG)
+
+
+
 
 
 
