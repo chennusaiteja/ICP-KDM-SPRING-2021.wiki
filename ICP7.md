@@ -1,8 +1,12 @@
 # PROTEGE:
 
 Protege is a suite of tools for ontology development and use. Before describing the tool itself, it is important to understand how terminologies and ontologies are built and stored in computers. Briefly, terminologies comprise lists of terms , and they may also specify attributes also called “slots” for those terms . Ontologies are similar to terminologies, but contain rich relationships amongst terms, enabling them to represent knowledge in a domain.
+### Screenshot of the GitHub repository
+
+![](https://user-images.githubusercontent.com/77810354/110514891-65d45f80-80cd-11eb-9c1f-1f20df95a21e.PNG)
 
 ## Building an family OWL Antology:
+
 
 Start a new empty Protege OWL Project by clicking new tab under file
 
@@ -22,6 +26,8 @@ The W3C Web Ontology Language (OWL) is a Semantic Web language designed to repre
 
 ![](https://user-images.githubusercontent.com/77810354/110419232-887b5f80-805e-11eb-9728-cf3a9e0a17ba.PNG)
 
+![](https://user-images.githubusercontent.com/77810354/110419234-8913f600-805e-11eb-8892-1d16f302b6e5.PNG)
+
 ### Adding sub-classes and instances by right click on parent class
 
 ![](https://user-images.githubusercontent.com/77810354/110419234-8913f600-805e-11eb-8892-1d16f302b6e5.PNG)
@@ -31,9 +37,11 @@ The W3C Web Ontology Language (OWL) is a Semantic Web language designed to repre
 ![](https://user-images.githubusercontent.com/77810354/110419233-887b5f80-805e-11eb-9530-a0d173ba3b8e.PNG)
 
 
+### Visualization of Ontology in WebVOWL.
 
+And having property of Gender.
 
-
+![](https://user-images.githubusercontent.com/77810354/110419231-887b5f80-805e-11eb-8ae0-125a45fdaf1a.PNG)
 
 
 
