@@ -1,4 +1,4 @@
-# Creating  the ontologies from the triplet using Protégé tool using three text files
+# Creating  the ontologies from the triplet using Protégé tool using Abstracts in three text files
 
 ## Triplet Extraction:
 
@@ -67,4 +67,7 @@ Challanges faced:
 
 Combination of ICP 3 and ICP 7
 
+Video Link:
+
+https://youtu.be/6Lr35IgrgM8
 
