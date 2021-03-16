@@ -54,7 +54,7 @@ https://user-images.githubusercontent.com/77810354/111239053-5e79ee00-85c6-11eb-
 
 ![](https://user-images.githubusercontent.com/77810354/111237643-83b92d00-85c3-11eb-8126-fe1e1c8b9dfd.PNG)
 
-Visualization of Ontology in WebVOWL for the triplets subject, predicate, object
+Visualization of Ontology in WebVOWL for the list of unique subjects, predicates and objects
 
 ![](https://user-images.githubusercontent.com/77810354/111237629-82880000-85c3-11eb-890a-58db4ba6d52d.PNG)
 
