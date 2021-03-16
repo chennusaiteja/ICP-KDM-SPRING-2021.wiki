@@ -1,4 +1,4 @@
-# Creating  the ontologies from the triplet using Protégé tool using Abstracts in three text files
+# Creating  the ontologies from the triplets(subject, object, and predicate) using the Protege tool 
 
 ## Triplet Extraction:
 
@@ -63,7 +63,7 @@ Git hub Repository Link:
 
 https://github.com/chennusaiteja/ICP-KDM-SPRING-2021/tree/main/ICP8
 
-Challanges faced:
+Challenges faced:
 
 Combination of ICP 3 and ICP 7
 
