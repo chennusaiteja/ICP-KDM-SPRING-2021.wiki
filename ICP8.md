@@ -59,6 +59,12 @@ Visualization of Ontology in WebVOWL for the triplets subject, predicate, object
 ![](https://user-images.githubusercontent.com/77810354/111237629-82880000-85c3-11eb-890a-58db4ba6d52d.PNG)
 
 
+Git hub Repository Link:
 
+https://github.com/chennusaiteja/ICP-KDM-SPRING-2021/tree/main/ICP8
+
+Challanges faced:
+
+Combination of ICP 3 and ICP 7
 
 
