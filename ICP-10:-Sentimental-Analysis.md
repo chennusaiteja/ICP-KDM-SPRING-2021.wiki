@@ -9,20 +9,33 @@ Sentiment analysis is a natural language processing technique used to determine 
 
 Running the source code
 
+![](https://user-images.githubusercontent.com/77810354/114465423-b6e3e180-9bac-11eb-8521-7332eecc4c7d.PNG))
 
-
-
-
-
+![](https://user-images.githubusercontent.com/77810354/114465422-b6e3e180-9bac-11eb-81ba-3543603a54aa.PNG)
+![](https://user-images.githubusercontent.com/77810354/114465423-b6e3e180-9bac-11eb-8521-7332eecc4c7d.PNG)
 ## Task2
 
-## **a.change the train/test ratio and compare your findings with original train/test split (70/30). Explain why you are observing these changes (if any).**
+## **a.change the train/test ratio and compare your findings with the original train/test split (70/30). Explain why you are observing these changes (if any).**
+Changing the ratio and analyzing the results
+
+the ratio train 80% and test 20%. Also, the model is fitting more closely to data which is reflected in val_accuracy
+
+![](https://user-images.githubusercontent.com/77810354/114466540-3c1bc600-9bae-11eb-8e6d-cabe27e4e14c.PNG)
 
 
 
+And for train 60% and test 40% less accuracy
+
+![](https://user-images.githubusercontent.com/77810354/114465858-4ee1cb00-9bad-11eb-9070-21f43d55e45d.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/114466059-910b0c80-9bad-11eb-8f12-1e98e1bea6f9.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/114466149-af710800-9bad-11eb-93ce-13ebda1cc25b.PNG)
 
 
+**## b.Change the number of layers in the model by adding a layer and dropping a layer (you need to do both) and compare the results with original settings.**
 
+If we add more layers then the accuracy is very less comparatively 
 
 
 
