@@ -57,3 +57,5 @@ And for train 60% and test 40% less accuracy
 ![](https://user-images.githubusercontent.com/77810354/114481550-6aa79a00-9bca-11eb-95e1-f58b83884133.PNG)
 
 ![](https://user-images.githubusercontent.com/77810354/114481551-6aa79a00-9bca-11eb-87fb-bcfd6d92a44f.PNG)
+
+**## c.Change the dropout ratio in the model and compare results with original configuration (drop out =0.5). Explain any observed changes.**
