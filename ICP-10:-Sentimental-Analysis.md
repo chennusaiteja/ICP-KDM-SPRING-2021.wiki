@@ -60,5 +60,22 @@ And for train 60% and test 40% less accuracy
 
 **## c.Change the dropout ratio in the model and compare results with original configuration (drop out =0.5). Explain any observed changes.**
 
+![](https://user-images.githubusercontent.com/77810354/114602689-852a5380-9c5c-11eb-8eda-a318d8920895.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/114602691-85c2ea00-9c5c-11eb-8ffb-42802bbd1d18.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/114602693-85c2ea00-9c5c-11eb-9b30-e33e864cdb0f.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/114602695-865b8080-9c5c-11eb-8fd8-d5d648911855.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/114602697-865b8080-9c5c-11eb-8e3a-d7806c373b62.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/114602698-865b8080-9c5c-11eb-94e0-2e1b65f152f7.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/114602701-86f41700-9c5c-11eb-88e0-451bd6bc0041.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/114602705-86f41700-9c5c-11eb-9398-76b550b4db37.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/114602687-852a5380-9c5c-11eb-93ee-477602dd04aa.PNG)
 
 
