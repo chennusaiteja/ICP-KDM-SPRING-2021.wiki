@@ -48,6 +48,11 @@ And for train 60% and test 40% less accuracy
 
 ![](https://user-images.githubusercontent.com/77810354/114478828-c66f2480-9bc4-11eb-9447-18c60fed1be3.PNG)
 
+![](https://user-images.githubusercontent.com/77810354/114498650-16141700-9bea-11eb-8d67-cd8110086244.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/114498651-16141700-9bea-11eb-8b1d-bd7cecea4cb4.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/114498653-16acad80-9bea-11eb-9c3d-6f1f96edddf1.PNG)
 
 ![](https://user-images.githubusercontent.com/77810354/114481550-6aa79a00-9bca-11eb-95e1-f58b83884133.PNG)
 
