@@ -72,7 +72,8 @@ And for train 60% and test 40% less accuracy
 
 ![](https://user-images.githubusercontent.com/77810354/114602698-865b8080-9c5c-11eb-94e0-2e1b65f152f7.PNG)
 
-d.Reduce the sampling of negative and neutral tweets and train the model again and compare it performance with original model. 
+## **d.Reduce the sampling of negative and neutral tweets and train the model again and compare it performance with original model. **
+
 
 ![](https://user-images.githubusercontent.com/77810354/114602701-86f41700-9c5c-11eb-88e0-451bd6bc0041.PNG)
 
