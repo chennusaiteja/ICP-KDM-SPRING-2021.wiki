@@ -58,7 +58,9 @@ And for train 60% and test 40% less accuracy
 
 ![](https://user-images.githubusercontent.com/77810354/114481551-6aa79a00-9bca-11eb-87fb-bcfd6d92a44f.PNG)
 
-**## c.Change the dropout ratio in the model and compare results with original configuration (drop out =0.5). Explain any observed changes.**
+**## c.Change the dropout ratio in the model and compare results with the original configuration (drop out =0.5). Explain any observed changes.**
+
+Dropout ratio of 0.8 resulted in good accuracy and there is no much difference in accuracy if we decrease the dropout ratio to 0.2
 
 ![](https://user-images.githubusercontent.com/77810354/114602689-852a5380-9c5c-11eb-8eda-a318d8920895.PNG)
 
@@ -75,6 +77,8 @@ And for train 60% and test 40% less accuracy
 ## **d.Reduce the sampling of negative and neutral tweets and train the model again and compare it performance with original model. **
 
 
+Reducing sampling of negative and neutral tweets results in low accuracy.
+
 ![](https://user-images.githubusercontent.com/77810354/114602701-86f41700-9c5c-11eb-88e0-451bd6bc0041.PNG)
 
 ![](https://user-images.githubusercontent.com/77810354/114602705-86f41700-9c5c-11eb-9398-76b550b4db37.PNG)
@@ -90,6 +94,8 @@ And for train 60% and test 40% less accuracy
 
 ## **e.Change the batch size and report the difference in model performance if any. **
 
+Increasing the batch size results in good accuracy
+
 ![](https://user-images.githubusercontent.com/77810354/114612692-0e935300-9c68-11eb-8950-93183cebfc83.PNG)
 
 ![](https://user-images.githubusercontent.com/77810354/114612693-0e935300-9c68-11eb-944f-fc736bfa7f8d.PNG)
@@ -97,4 +103,5 @@ And for train 60% and test 40% less accuracy
 ![](https://user-images.githubusercontent.com/77810354/114612695-0f2be980-9c68-11eb-9f7a-d1e99a42c8e5.PNG)
 
 ![](https://user-images.githubusercontent.com/77810354/114612698-0f2be980-9c68-11eb-9e03-fd43e2f36a06.PNG)
+
 
