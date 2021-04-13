@@ -81,4 +81,20 @@ And for train 60% and test 40% less accuracy
 
 ![](https://user-images.githubusercontent.com/77810354/114602687-852a5380-9c5c-11eb-93ee-477602dd04aa.PNG)
 
+![](https://user-images.githubusercontent.com/77810354/114612700-0f2be980-9c68-11eb-9b85-a028b2c19051.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/114612701-0fc48000-9c68-11eb-875d-eb27ecc90f64.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/114612689-0dfabc80-9c68-11eb-82ce-911fc596a46d.PNG)
+
+
+## **e.Change the batch size and report the difference in model performance if any. **
+
+![](https://user-images.githubusercontent.com/77810354/114612692-0e935300-9c68-11eb-8950-93183cebfc83.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/114612693-0e935300-9c68-11eb-944f-fc736bfa7f8d.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/114612695-0f2be980-9c68-11eb-9f7a-d1e99a42c8e5.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/114612698-0f2be980-9c68-11eb-9e03-fd43e2f36a06.PNG)
 
