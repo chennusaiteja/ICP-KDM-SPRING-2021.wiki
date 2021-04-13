@@ -104,4 +104,6 @@ Increasing the batch size results in good accuracy
 
 ![](https://user-images.githubusercontent.com/77810354/114612698-0f2be980-9c68-11eb-9e03-fd43e2f36a06.PNG)
 
+f.Report all the changes into a tabular form for easy comparison.
 
+![](https://user-images.githubusercontent.com/77810354/114622859-24a71080-9c74-11eb-9210-d40e28f25a74.PNG)
