@@ -77,4 +77,9 @@ pool_size = 3
 
 If we are Predicting 20 Imahes, Corresponding labels are not matching with the prediction labeling.
 
+## Video Url:
+
+https://www.youtube.com/watch?v=CN0_q1SeVbc
+
+
 
