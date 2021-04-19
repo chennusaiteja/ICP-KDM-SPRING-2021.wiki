@@ -38,8 +38,22 @@ The classes are completely mutually exclusive. There is no overlap between autom
 Reduce our input from 3072-> 1024->784 -> 512 -> 256 -> 128 -> 64, encoder path
 then expand it back up 64 -> 128 -> 256 -> 512 -> 784, decoder path
 
+![](https://user-images.githubusercontent.com/77810354/115276403-96fe7180-a108-11eb-9ecb-1dbc27da11cb.PNG)
 
+![](https://user-images.githubusercontent.com/77810354/115276854-2d329780-a109-11eb-8e10-23dc649a8fb1.PNG)
 
+Changed Parameters according to the model
 
+# Creating Encoder
 
+reducing our input from 3072-> 1024-> 784 -> 512 -> 256 -> 128 -> 64 (encoder path), then expand it back up 64 -> 128 -> 256 -> 512 -> 784(decoder path).
 
+![](https://user-images.githubusercontent.com/77810354/115277441-e85b3080-a109-11eb-8f22-cf576c2396e9.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/115277442-e85b3080-a109-11eb-846f-60c2e1cd7257.PNG)
+
+# ADAM optimizer
+
+![](https://user-images.githubusercontent.com/77810354/115278291-e5ad0b00-a10a-11eb-9db0-35a0989d2a44.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/115278474-1ab95d80-a10b-11eb-96b0-c9f39fcd45a0.PNG)
