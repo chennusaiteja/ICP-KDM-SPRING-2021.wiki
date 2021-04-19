@@ -73,3 +73,8 @@ pool_size = 3
 
 ![](https://user-images.githubusercontent.com/77810354/115279699-a54e8c80-a10c-11eb-8ff3-652752372385.PNG)
 
+## Challenges faced:
+
+If we are Predicting 20 Imahes, Corresponding labels are not matching with the prediction labeling.
+
+
