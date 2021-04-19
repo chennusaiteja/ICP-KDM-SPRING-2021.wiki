@@ -56,4 +56,20 @@ reducing our input from 3072-> 1024-> 784 -> 512 -> 256 -> 128 -> 64 (encoder pa
 
 ![](https://user-images.githubusercontent.com/77810354/115278291-e5ad0b00-a10a-11eb-9db0-35a0989d2a44.PNG)
 
+## We’ll be using the simpler Sequential model since our CNN will be a linear stack of layers.
+
+Changed accordingly
+num_filters = 8
+filter_size = 5
+pool_size = 3
+
 ![](https://user-images.githubusercontent.com/77810354/115278474-1ab95d80-a10b-11eb-96b0-c9f39fcd45a0.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/115279103-e4301280-a10b-11eb-8ad4-25e2db280989.PNG)
+
+## Model Predictions:
+
+![](https://user-images.githubusercontent.com/77810354/115279509-72a49400-a10c-11eb-96b5-f52bd781ec6a.PNG)
+
+![](https://user-images.githubusercontent.com/77810354/115279699-a54e8c80-a10c-11eb-8ff3-652752372385.PNG)
+
