@@ -39,3 +39,10 @@ fundamentals.csv: metrics extracted from annual SEC 10K fillings (2012-2016), sh
 
 ![](https://user-images.githubusercontent.com/77810354/116135703-09d29400-a697-11eb-98b9-69fed9ad4e30.PNG)
 
+## GitHub Repository:
+
+https://github.com/chennusaiteja/ICP-KDM-SPRING-2021/tree/main/ICP12
+
+## Video URL:
+
+https://youtu.be/ABg8RVd6lBo
