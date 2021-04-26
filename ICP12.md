@@ -40,6 +40,10 @@ fundamentals.csv: metrics extracted from annual SEC 10K fillings (2012-2016), sh
 
 ![](https://user-images.githubusercontent.com/77810354/116137117-c37e3480-a698-11eb-9611-f63aee51e213.PNG)
 
+## LSTM is that using the previous data to predict the future, plots the test data and predicted data as the same time, and we can find that the actual predicted result is that the predicted result is very similar to the several data. Using LSTM just repeat the trending of several data before.
+
+## In summary, using LSTM have a very good result
+
 ## GitHub Repository:
 
 https://github.com/chennusaiteja/ICP-KDM-SPRING-2021/tree/main/ICP12
