@@ -32,6 +32,7 @@ fundamentals.csv: metrics extracted from annual SEC 10K fillings (2012-2016), sh
 ![](https://user-images.githubusercontent.com/77810354/116135707-0a6b2a80-a697-11eb-8ba6-e45c9d26c4f3.PNG)
 
 ![](https://user-images.githubusercontent.com/77810354/116135708-0a6b2a80-a697-11eb-84bb-dd414c59e4dd.PNG)
+## parameters to be set to suit the prediction model
 
 ![](https://user-images.githubusercontent.com/77810354/116135701-0939fd80-a697-11eb-9866-4b2f7ee7aff0.PNG)
 
